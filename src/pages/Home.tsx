@@ -16,7 +16,7 @@ export function Home() {
     title: SITE.title,
     description: SITE.description,
     keywords:
-      "Ahmad Ibrahim, Web Developer, React, Node.js, Next.js, AI, Machine Learning, Python, PHP, Laravel, MySQL, PNY Training, NAVTEC, Portfolio, Pakistan",
+      "Ahmad Ibrahim, Ahmad Ibrahim portfolio, Ahmad Ibrahim software developer, Ahmad Ibrahim Pakistan, Ahmad Ibrahim Aheer, React, Next.js, Node.js, PHP, Laravel, AI, Machine Learning, Python, Pakistan",
   });
 
   return (

@@ -1,9 +1,9 @@
 export const SITE = {
   name: "Ahmad Ibrahim",
   url: "https://ahmad-ibrahim-portfolio-eta.vercel.app",
-  title: "Ahmad Ibrahim — Software Developer & AI/ML Enthusiast",
+  title: "Ahmad Ibrahim — Software Developer & AI/ML Portfolio",
   description:
-    "Software development meets machine intelligence. Explore Ahmad Ibrahim’s React, Next.js, full-stack, PHP/Laravel, and AI/ML work.",
+    "Portfolio of Ahmad Ibrahim, a software developer from Pakistan building React, Next.js, Node.js, Laravel and AI/ML projects. See projects, skills and articles.",
   email: "malikahmadibrahim332@gmail.com",
   github: "https://github.com/ahmad-ibrahim-aheer/",
   contact:
