@@ -2,6 +2,7 @@ import { ArrowDown, ArrowUpRight, Github } from "lucide-react";
 import { motion, useReducedMotion } from "motion/react";
 import { EASE } from "../components/Animation";
 import { SITE } from "../data/site";
+import profile from "../components/assets/images/profile.webp";
 
 export function Hero() {
   const reduced = useReducedMotion();
@@ -67,6 +68,27 @@ export function Hero() {
             </div>
           </motion.div>
         </div>
+        <motion.div
+          className="hero-profile"
+          initial={reduced ? false : { opacity: 0, scale: 0.94 }}
+          animate={{ opacity: 1, scale: 1 }}
+          transition={{ duration: 0.8, delay: 0.25, ease: EASE }}
+        >
+          <div className="profile-frame">
+            <img
+              src={profile}
+              alt="Portrait of Ahmad Ibrahim"
+              width="800"
+              height="800"
+              fetchPriority="high"
+              decoding="async"
+            />
+          </div>
+          <p className="profile-caption">
+            <strong>Ahmad Ibrahim</strong>
+            <span>Software developer · Pakistan</span>
+          </p>
+        </motion.div>
       </div>
       <div className="shell hero-bottom">
         <a href="#about" className="scroll-cue">
