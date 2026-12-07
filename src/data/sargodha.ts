@@ -33,7 +33,6 @@ export const SARGODHA = {
   ],
   facts: [
     ["Name", "Ahmad Ibrahim"],
-    ["Also written as", "Ahmed Ibrahim (alternate spelling of the same name)"],
     ["Role", "Software developer · AI/ML enthusiast"],
     ["Education", "BS Computer Science, University of Sargodha (2024–2028)"],
     ["Studies in", "Sargodha, Punjab, Pakistan"],

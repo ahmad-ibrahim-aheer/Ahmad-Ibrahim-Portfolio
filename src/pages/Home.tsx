@@ -16,7 +16,7 @@ export function Home() {
     title: SITE.title,
     description: SITE.description,
     keywords:
-      "Ahmad Ibrahim, Ahmad Ibrahim portfolio, Ahmad Ibrahim software developer, Ahmad Ibrahim Pakistan, Ahmad Ibrahim Aheer, Ahmed Ibrahim, Ahmed Ibrahim software developer, software developer in Sargodha, computer science student Sargodha, University of Sargodha student, React, Next.js, Node.js, PHP, Laravel, AI, Machine Learning, Python, Pakistan",
+      "Ahmad Ibrahim, Ahmad Ibrahim portfolio, Ahmad Ibrahim software developer, Ahmad Ibrahim Pakistan, Ahmad Ibrahim Aheer, software developer in Sargodha, computer science student Sargodha, University of Sargodha student, React, Next.js, Node.js, PHP, Laravel, AI, Machine Learning, Python, Pakistan",
   });
 
   return (
