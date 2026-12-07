@@ -11,6 +11,12 @@
     </image:image>
   </url>
   <url>
+    <loc>https://ahmad-ibrahim-portfolio-eta.vercel.app/sargodha</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://ahmad-ibrahim-portfolio-eta.vercel.app/blog</loc>
     <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>

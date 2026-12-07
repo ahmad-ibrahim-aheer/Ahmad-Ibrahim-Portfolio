@@ -5,6 +5,10 @@
       "destination": "/blog/index.html"
     },
     {
+      "source": "/sargodha",
+      "destination": "/sargodha/index.html"
+    },
+    {
       "source": "/(.*)",
       "destination": "/index.html"
     }

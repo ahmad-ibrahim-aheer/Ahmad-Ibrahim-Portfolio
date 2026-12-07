@@ -9,6 +9,11 @@ import { Home } from "./pages/Home";
 const BlogPage = lazy(() =>
   import("./pages/BlogPage").then((module) => ({ default: module.BlogPage })),
 );
+const SargodhaPage = lazy(() =>
+  import("./pages/SargodhaPage").then((module) => ({
+    default: module.SargodhaPage,
+  })),
+);
 export default function App() {
   return (
     <MotionConfig reducedMotion="user">
@@ -22,13 +27,14 @@ export default function App() {
           <Suspense
             fallback={
               <main id="main-content" className="route-loading" role="status">
-                Loading articles…
+                Loading…
               </main>
             }
           >
             <Routes>
               <Route path="/" element={<Home />} />
               <Route path="/blog" element={<BlogPage />} />
+              <Route path="/sargodha" element={<SargodhaPage />} />
               <Route
                 path="*"
                 element={
