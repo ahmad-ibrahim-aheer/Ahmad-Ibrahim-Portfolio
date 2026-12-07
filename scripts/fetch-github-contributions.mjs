@@ -53,11 +53,19 @@ if (payload.errors?.length) {
 const calendar = payload.data?.user?.contributionsCollection?.contributionCalendar;
 if (!calendar) throw new Error(`GitHub user not found or contribution calendar unavailable: ${username}`);
 
+const LEVELS = {
+  NONE: 0,
+  FIRST_QUARTILE: 1,
+  SECOND_QUARTILE: 2,
+  THIRD_QUARTILE: 3,
+  FOURTH_QUARTILE: 4,
+};
+
 const days = calendar.weeks.flatMap((week) =>
   week.contributionDays.map((day) => ({
     date: day.date,
     count: day.contributionCount,
-    level: Number(day.contributionLevel.replace("CONTRIBUTION_LEVEL_", "")),
+    level: LEVELS[day.contributionLevel] ?? 0,
   })),
 );
 
