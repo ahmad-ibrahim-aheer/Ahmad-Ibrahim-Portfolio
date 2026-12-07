@@ -19,8 +19,8 @@ export function About() {
             <img
               src={portrait}
               alt="Ahmad Ibrahim"
-              width="800"
-              height="1000"
+              width="1000"
+              height="1250"
               loading="lazy"
             />
             <div className="portrait-caption">
