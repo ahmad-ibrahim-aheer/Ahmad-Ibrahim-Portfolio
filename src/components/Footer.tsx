@@ -10,6 +10,7 @@ export function Footer() {
           <span className="footer-built">
             <Code2 size={14} /> Built with React & Tailwind
           </span>
+          <Link to="/sargodha">Sargodha</Link>
           <Link to="/blog">Writings</Link>
           <button
             className="icon-button"

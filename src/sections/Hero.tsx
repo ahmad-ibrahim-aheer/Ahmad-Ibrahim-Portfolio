@@ -1,5 +1,6 @@
 import { ArrowDown, ArrowUpRight, Github } from "lucide-react";
 import { motion, useReducedMotion } from "motion/react";
+import { Link } from "react-router-dom";
 import { EASE } from "../components/Animation";
 import { SITE } from "../data/site";
 import profile from "../components/assets/images/profile.webp";
@@ -61,6 +62,8 @@ export function Hero() {
             </div>
             <div className="hero-details">
               <span>Based in Pakistan</span>
+              <span className="tiny-divider" />
+              <Link to="/sargodha">University of Sargodha</Link>
               <span className="tiny-divider" />
               <a href={SITE.github} target="_blank" rel="noreferrer">
                 <Github size={15} /> GitHub <ArrowUpRight size={13} />

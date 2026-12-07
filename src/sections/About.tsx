@@ -1,4 +1,5 @@
 import { ArrowUpRight, MapPin } from "lucide-react";
+import { Link } from "react-router-dom";
 import { Reveal } from "../components/Animation";
 import { SectionHeader } from "../components/SectionHeader";
 import { HIGHLIGHTS } from "../data/portfolio";
@@ -48,24 +49,30 @@ export function About() {
                 backend logic.
               </p>
               <p>
-                I'm pursuing a Bachelor's in Computer Science at the University
-                of Sargodha, connecting academic theory with practical
-                application. I care about clean, maintainable code, advanced web
-                patterns, and scalable SaaS platforms.
+                I'm a Computer Science student at the University of Sargodha in
+                Sargodha, Punjab, pursuing my Bachelor's degree (2024–2028) and
+                connecting academic theory with practical application. I care
+                about clean, maintainable code, advanced web patterns, and
+                scalable SaaS platforms.
               </p>
               <p>
                 Alongside my work in AI/ML and PHP/Laravel, I'm progressively
                 exploring mobile app development and cross-platform solutions.
               </p>
             </Reveal>
-            <a
-              className="text-link"
-              href={SITE.github}
-              target="_blank"
-              rel="noreferrer"
-            >
-              Follow what I'm building <ArrowUpRight size={17} />
-            </a>
+            <div className="about-links">
+              <Link to="/sargodha" className="text-link">
+                My work and studies in Sargodha <ArrowUpRight size={17} />
+              </Link>
+              <a
+                className="text-link"
+                href={SITE.github}
+                target="_blank"
+                rel="noreferrer"
+              >
+                Follow what I'm building <ArrowUpRight size={17} />
+              </a>
+            </div>
           </div>
           <div className="about-bento">
             {HIGHLIGHTS.map(({ icon: Icon, title, desc }, i) => (
