@@ -4,6 +4,7 @@ import { ArrowUpRight, Menu, X } from "lucide-react";
 import { Link, useLocation } from "react-router-dom";
 import { ThemeToggle } from "./ThemeToggle";
 import { NAV_LINKS } from "../data/site";
+import logo from "./assets/images/logo.webp";
 
 export function Navbar() {
   const [scrolled, setScrolled] = useState(false);
@@ -96,9 +97,13 @@ export function Navbar() {
     <header className={`navbar ${scrolled ? "is-scrolled" : ""}`}>
       <div className="nav-panel">
         <Link to="/" className="brand" aria-label="Ahmad Ibrahim home">
-          <span className="brand-mark">
-            ai<span>.</span>
-          </span>
+          <img
+            className="brand-mark"
+            src={logo}
+            alt=""
+            width="37"
+            height="37"
+          />
           <span>
             Ahmad Ibrahim<span className="brand-dot">.</span>
           </span>

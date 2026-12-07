@@ -387,22 +387,13 @@ section[id] {
   white-space: nowrap;
 }
 .brand-mark {
-  font-size: 23px;
-  font-weight: 700;
-  letter-spacing: -0.08em;
   width: 37px;
   height: 37px;
-  display: grid;
-  grid-auto-flow: column;
-  justify-content: center;
-  align-content: center;
-  background: var(--card-soft);
+  flex: none;
+  object-fit: cover;
   border: 1px solid var(--border);
   border-radius: 9px;
-}
-.brand-mark span,
-.brand-dot {
-  color: var(--accent);
+  background: var(--card-soft);
 }
 .desktop-nav {
   display: flex;
@@ -1568,7 +1559,6 @@ section[id] {
   .brand-mark {
     width: 32px;
     height: 32px;
-    font-size: 21px;
   }
   .icon-button {
     width: 38px;
