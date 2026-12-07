@@ -4,9 +4,8 @@ import {
   useReducedMotion,
   useScroll,
   useSpring,
-  useTransform,
 } from "motion/react";
-import { useRef, type ReactNode, type PointerEvent } from "react";
+import type { ReactNode, PointerEvent } from "react";
 
 export const EASE = [0.22, 1, 0.36, 1] as const;
 
@@ -87,17 +86,3 @@ export function ScrollProgress() {
   );
 }
 
-export function HeroDepth({ children }: { children: ReactNode }) {
-  const ref = useRef<HTMLDivElement>(null);
-  const reduced = useReducedMotion();
-  const { scrollYProgress } = useScroll({
-    target: ref,
-    offset: ["start start", "end start"],
-  });
-  const y = useTransform(scrollYProgress, [0, 1], [0, 65]);
-  return (
-    <motion.div ref={ref} style={{ y: reduced ? 0 : y }} className="hero-art">
-      {children}
-    </motion.div>
-  );
-}

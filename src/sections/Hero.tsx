@@ -1,7 +1,6 @@
 import { ArrowDown, ArrowUpRight, Github } from "lucide-react";
 import { motion, useReducedMotion } from "motion/react";
-import { EASE, HeroDepth } from "../components/Animation";
-import { HeroVisual } from "../components/HeroVisual";
+import { EASE } from "../components/Animation";
 import { SITE } from "../data/site";
 
 export function Hero() {
@@ -68,15 +67,6 @@ export function Hero() {
             </div>
           </motion.div>
         </div>
-        <HeroDepth>
-          <HeroVisual />
-          <div className="scene-label scene-label-top">
-            <span className="status-dot" /> Ideas, connected.
-          </div>
-          <div className="scene-label scene-label-bottom">
-            <span className="mono">01 /</span> SOFTWARE × INTELLIGENCE
-          </div>
-        </HeroDepth>
       </div>
       <div className="shell hero-bottom">
         <a href="#about" className="scroll-cue">
