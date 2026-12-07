@@ -12,7 +12,7 @@ export function SargodhaPage() {
     title: SARGODHA.title,
     description: SARGODHA.description,
     keywords:
-      "software developer in Sargodha, computer science student Sargodha, University of Sargodha student, AI ML developer Sargodha, Ahmad Ibrahim Sargodha, Ahmad Ibrahim University of Sargodha",
+      "software developer in Sargodha, computer science student Sargodha, University of Sargodha student, AI ML developer Sargodha, Ahmad Ibrahim Sargodha, Ahmad Ibrahim University of Sargodha, Ahmed Ibrahim Sargodha, Ahmed Ibrahim software developer",
     path: SARGODHA_PATH,
   });
   return (
