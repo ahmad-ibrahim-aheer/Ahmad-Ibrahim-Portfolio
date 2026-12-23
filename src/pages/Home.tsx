@@ -3,6 +3,7 @@ import { About } from "../sections/About";
 import { Skills } from "../sections/Skills";
 import { Projects } from "../sections/Projects";
 import { AIML, PHPLaravel } from "../sections/Expertise";
+import { Experience } from "../sections/Experience";
 import { Blog } from "../sections/Blog";
 import { Contact } from "../sections/Contact";
 import { GitHubActivity } from "../sections/GitHubActivity";
@@ -27,6 +28,7 @@ export function Home() {
       <Projects />
       <GitHubActivity />
       <AIML />
+      <Experience />
       <PHPLaravel />
       <Blog />
       <Contact />
