@@ -7,21 +7,21 @@ const topics = [
     icon: Database,
     title: "Retrieval-Augmented Generation",
     description:
-      "Understanding and working with RAG workflows that connect language models to external knowledge through document processing, retrieval, embeddings and contextual generation.",
+      "Building RAG workflows that connect language models to external knowledge through document processing, retrieval, embeddings and contextual generation.",
     skills: ["RAG", "Chunking", "Vector Search", "Embeddings"],
   },
   {
     icon: Workflow,
     title: "LangChain & AI Workflows",
     description:
-      "Building an understanding of LangChain components for composing model calls, retrieval pipelines, prompt templates and tool-connected workflows.",
+      "Working with LangChain components to compose model calls, retrieval pipelines, prompt templates and tool-connected workflows.",
     skills: ["LangChain", "Chains", "Retrievers", "Tool Calling"],
   },
   {
     icon: Sparkles,
     title: "LLMs & Generative AI",
     description:
-      "Exploring how large language models are used through APIs, prompt design and structured interactions to create useful AI-powered applications.",
+      "Working with large language models through APIs, prompt design and structured interactions to develop AI-powered applications.",
     skills: ["LLM APIs", "Prompt Engineering", "Structured Output", "AI Agents"],
   },
 ];
@@ -41,7 +41,7 @@ export function GenerativeAI() {
             <div className="eyebrow cyan">GENERATIVE AI · LLM ENGINEERING</div>
             <h3>From model capability to useful systems.</h3>
             <p>
-              My Generative AI learning and implementation work covers the
+              My Generative AI work covers the
               building blocks used to connect language models with external
               knowledge, application logic and tools.
             </p>
