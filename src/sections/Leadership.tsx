@@ -1,4 +1,4 @@
-import { Mic2, Users, Lightbulb, CalendarDays } from "lucide-react";
+import { Mic2, Users, Lightbulb } from "lucide-react";
 import { Reveal } from "../components/Animation";
 import { SectionHeader } from "../components/SectionHeader";
 
