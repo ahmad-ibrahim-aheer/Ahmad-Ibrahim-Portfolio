@@ -2022,3 +2022,80 @@ section[id] {
   align-items: center;
   gap: 7px;
 }
+
+
+/* Generative AI and community portfolio sections */
+.genai-intro {
+  display: grid;
+  grid-template-columns: 1.3fr 0.7fr;
+  gap: 36px;
+  align-items: center;
+  margin-bottom: 28px;
+}
+
+.genai-intro h3 {
+  font-size: clamp(24px, 3vw, 36px);
+  line-height: 1.2;
+  letter-spacing: -0.04em;
+  font-weight: 500;
+  margin: 14px 0;
+}
+
+.genai-intro p {
+  max-width: 680px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.85;
+}
+
+.genai-mark {
+  min-height: 150px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--card);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 24px;
+  color: var(--muted);
+}
+
+.genai-mark svg {
+  color: var(--accent);
+  flex-basis: 100%;
+  margin: 0 auto;
+}
+
+.genai-mark span {
+  font-family: var(--mono);
+  font-size: 9px;
+  letter-spacing: 0.1em;
+}
+
+.genai-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.leadership-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+@media (max-width: 767px) {
+  .genai-intro {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+  .genai-grid,
+  .leadership-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 479px) {
+  .genai-grid,
+  .leadership-grid {
+    grid-template-columns: 1fr;
+  }
+}

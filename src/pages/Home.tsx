@@ -3,6 +3,8 @@ import { About } from "../sections/About";
 import { Skills } from "../sections/Skills";
 import { Projects } from "../sections/Projects";
 import { AIML, PHPLaravel } from "../sections/Expertise";
+import { GenerativeAI } from "../sections/GenerativeAI";
+import { Leadership } from "../sections/Leadership";
 import { Experience } from "../sections/Experience";
 import { Blog } from "../sections/Blog";
 import { Contact } from "../sections/Contact";
@@ -17,7 +19,7 @@ export function Home() {
     title: SITE.title,
     description: SITE.description,
     keywords:
-      "Ahmad Ibrahim, Ahmad Ibrahim portfolio, Ahmad Ibrahim software developer, Ahmad Ibrahim Pakistan, Ahmad Ibrahim Aheer, software developer in Sargodha, computer science student Sargodha, University of Sargodha student, React, Next.js, Node.js, PHP, Laravel, AI, Machine Learning, Python, Pakistan",
+      "Ahmad Ibrahim, Ahmad Ibrahim portfolio, software developer, University of Sargodha, React, AI, Machine Learning, Deep Learning, NLP, RAG, LangChain, Generative AI, LLM, Pakistan",
   });
 
   return (
@@ -28,6 +30,8 @@ export function Home() {
       <Projects />
       <GitHubActivity />
       <AIML />
+      <GenerativeAI />
+      <Leadership />
       <Experience />
       <PHPLaravel />
       <Blog />

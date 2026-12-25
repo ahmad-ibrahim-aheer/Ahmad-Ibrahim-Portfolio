@@ -7,6 +7,8 @@ import {
   ChartNoAxesCombined,
   Network,
   Sparkles,
+  Layers3,
+  AudioLines,
   Route,
   ShieldCheck,
   GraduationCap,
@@ -136,6 +138,27 @@ export const AI_WORK: WorkCard[] = [
       "Applying unsupervised clustering to explore patterns and group similar observations in data without predefined labels.",
     icon: Network,
     skills: ["Unsupervised Learning", "Clustering", "Pattern Discovery"],
+  },
+  {
+    title: "Deep Learning & Neural Networks",
+    description:
+      "Studying and applying deep learning concepts, neural network architectures and training workflows, including Transformer-based approaches for language tasks.",
+    icon: Layers3,
+    skills: ["Deep Learning", "Neural Networks", "Backpropagation", "Transformers"],
+  },
+  {
+    title: "NLP & Language Understanding",
+    description:
+      "Working with natural language processing concepts for text preparation, representation and information extraction, including named entity recognition and ticker extraction in financial text.",
+    icon: AudioLines,
+    skills: ["NLP", "Text Processing", "NER", "Embeddings"],
+  },
+  {
+    title: "Model Evaluation & Experimentation",
+    description:
+      "Evaluating machine learning experiments with appropriate metrics, validation strategies and model comparisons to understand performance and improve predictive results.",
+    icon: ChartNoAxesCombined,
+    skills: ["Model Evaluation", "Validation", "Metrics", "Hyperparameter Tuning"],
   },
   {
     title: "Transformers & LLM Fine-Tuning",
